@@ -1,0 +1,50 @@
+.button-primary {
+    margin: var(--xxs);
+    padding: var(--xs) var(--sm);
+    background: var(--primary-background);
+    color: var(--on-surface);
+    text-decoration: none;
+    font-size: var(--sm);
+    border-radius: var(--md);
+    transition: 0.5s;
+}
+
+.button-primary:hover {
+    color: var(--on-surface);
+    background: var(--surface);
+    transition: 0.5s;
+}
+
+.button-secondary {
+    margin: var(--xxs);
+    padding: var(--xs) var(--sm);
+    background: var(--surface);
+    color: var(--on-surface);
+    text-decoration: none;
+    font-size: var(--sm);
+    border-radius: var(--md);
+    transition: 0.5s;
+}
+
+.button-secondary:hover {
+    color: var(--surface);
+    background: var(--on-surface);
+    transition: 0.5s;
+}
+
+.button-report {
+    text-align: center;
+    border-radius: var(--xxs);
+    padding: var(--xxs);
+    margin: var(--xxs);
+    background: none;
+    border: 2px solid var(--secondary-on-container);
+    color: var(--secondary-on-container);
+}
+
+.button-report:hover {
+    background: none;
+    box-shadow: 0px 0px 8px var(--on-surface);
+    color: var(--secondary-on-container);
+    transition: 0.3s;
+}

@@ -1,0 +1,34 @@
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--md);
+    color: var(--on-surface);
+    text-align: end;
+    font-size: var(--xs);
+}
+
+.footer-nav {
+    padding: 0 var(--xs);
+}
+
+#footer-button {
+    font-size: var(--xs);
+}
+
+#footer-button:hover {
+    color: var(--surface);
+    background: var(--on-surface);
+    transition: 0.5s;
+}
+
+.footer-content {
+    margin-top: var(--xxs);
+    padding: var(--md) var(--sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--primary-container);
+    color: var(--on-surface-dark);
+    text-align: center;
+    font-size: var(--xs);
+}

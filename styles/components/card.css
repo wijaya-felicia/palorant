@@ -1,0 +1,116 @@
+.card {
+    width: 18%;
+    padding: var(--xs);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--secondary-container);
+    color: var(--secondary-on-container);
+    border-radius: var(--xs);
+}
+
+.card-title {
+    font-size: var(--md);
+}
+
+hr {
+    width: 100%;
+    border: 1px solid var(--on-surface-dark);
+    margin-top: var(--xxs);
+    margin-bottom: var(--xs);
+}
+
+.card-image {
+    overflow: hidden;
+    height: 50vh;
+    width: 100%;
+    border-radius: var(--xs);
+}
+
+.card-image img{
+    object-fit: contain;
+    border-radius: var(--xs);
+}
+
+.card-content {
+    margin-top: var(--xs);
+}
+
+.card-tag {
+    padding: 0 var(--xxs);
+    border: 2px solid var(--on-surface);
+    border-radius: var(--xs);
+    text-align: center;
+}
+
+.card-description {
+    margin-top: var(--xxs);
+    text-align: justify;
+}
+/* 
+.card-content{
+    display: flex;
+    flex-direction: column;
+    gap: var(--xxs);
+    width: 100%;
+    text-align: start;
+    align-items: start;
+}
+
+.card-title{
+    font-size: var(--md);
+    text-align: center;
+}
+
+.card-subtitle{
+    background-color: var(--surface);
+    padding: 0 var(--xs);
+    border-radius: var(--sm);
+    font-size: var(--xs);
+    color: var(--white);
+}
+
+.card-text{
+    font-size: var(--xs);
+}
+
+.card-image{
+    overflow: hidden;
+    height: 400px;
+    width: 100%;
+    align-items: center;
+    object-fit: cover;
+}
+
+.headline{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--surface);
+} */
+
+@media(max-width: 768px){
+    .card {
+        width: 40%;
+        padding: var(--xs);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: var(--secondary-container);
+        color: var(--secondary-on-container);
+        border-radius: var(--xs);
+    }
+
+    .card-image{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-image img{
+        height: 75vh;
+        overflow: hidden;
+    }
+}

@@ -1,0 +1,159 @@
+.home-banner-primary {
+    margin: var(--xs) 0;
+    padding: var(--md);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--sm);
+    background: var(--primary-background);
+    color: var(--primary-on-background);
+}
+
+.home-banner-secondary {
+    margin: var(--xs) 0;
+    padding: var(--md);
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--sm);
+    background: var(--secondary-background);
+    color: var(--secondary-on-background);
+}
+
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sm);
+    width: 40%;
+    text-align: end;
+    align-items: end;
+}
+
+.banner-title {
+    font-size: var(--lg);
+}
+
+.banner-text {
+    font-size: var(--sm);
+}
+
+.banner-image {
+    overflow: hidden;
+    width: 60%;
+    align-items: center;
+    object-fit: cover;
+}
+
+#banner-left{
+    padding-left: var(--lg);
+}
+
+#banner-right{
+    padding-right: var(--lg);
+}
+
+#banner-content-align{
+    text-align: start; 
+    align-items: start; 
+}
+
+.banner{
+    margin-bottom: var(--xs);
+    padding: var(--md);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--sm);
+    height: 60vh;
+    border-radius: var(--xxs);
+}
+
+#gradient{
+    background-image: linear-gradient(var(--secondary-container), var(--surface));
+}
+
+#agents{
+    background-image: url("../../assets/4k-hd-valorant-agents-silhouette-icv5f0gzzprzfxv3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    color: var(--primary-on-background);
+}
+
+#logo{
+    background-image: url("../../assets/valorant-wallpaper-1440x900.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    color: var(--primary-on-background);
+}
+
+.new-banner-title{
+    font-size: var(--lg);
+    color: var(--primary-on-background);
+    text-shadow: 0px 0px var(--xs) var(--primary-on-background);
+}
+
+.new-banner-text{
+    text-align: center;
+    font-size: var(--sm);
+    color: var(--primary-on-background);
+    text-shadow: 0px 0px var(--xs) var(--primary-on-background);
+}
+
+iframe{
+    width: 60%;
+    height: 60vh;
+}
+
+@media (max-width: 768px){
+    .home-banner-primary {
+        flex-direction: column-reverse;
+    }
+    
+    .home-banner-secondary {
+        flex-direction: column-reverse;
+    }
+    
+    .banner-content {
+        gap: var(--xxs);
+        width: 80%;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .banner-title {
+        font-size: var(--lg);
+    }
+    
+    .banner-text {
+        font-size: var(--sm);
+    }
+    
+    .banner-image {
+        width: 100%;
+    }
+
+    iframe{
+        width: 100%;
+        height: 40vh;
+    }
+    
+    #banner-left{
+        padding-left: 0;
+    }
+    
+    #banner-right{
+        padding-right: 0;
+    }
+    
+    #banner-content-align{
+        text-align: center; 
+        align-items: center; 
+    }
+}
